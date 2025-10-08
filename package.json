@@ -1,0 +1,24 @@
+{
+  "name": "authdotsol-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.2",
+    "@supabase/supabase-js": "^2.50.2",
+    "bs58": "^4.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2",
+    "text-encoding": "^0.7.0",
+    "tweetnacl": "^1.0.3"
+  }
+}
